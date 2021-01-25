@@ -20,4 +20,4 @@ git clone https://github.com/UmaJenn/Hana.git
 ・Invite: `https://discord.com/oauth2/authorize?client_id=INSERT_CLIENT_ID_HERE&scope=bot&permissions=8`
 
 ### Notice 
-I'm so sorry if I couldn't help out much but here's the 
+I'm so sorry if I couldn't help out much but here's the most I can help!
