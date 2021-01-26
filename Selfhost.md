@@ -13,6 +13,7 @@ git clone https://github.com/UmaJenn/Hana.git
 ・Get your bot token!  
 ・Copy the token and fill in the information needed into the `config.json` file.  
 ・Replace all the information according to the variables needed in the file.  
+・Once you're done, run `main.py` file.
 
 ### Inviting the bot
 ・Once you're done with filling in all the information, invite the bot.  
