@@ -1,12 +1,32 @@
 # Getting Started
 ## Installation
+### Operating Systems
+As of writing this, Hana is proven to be able to work in the following operating systems:  
+- MacOS 10.15.6  
+
 ### Requirements
-You will require: `Python 3.7`
+- [python3](https://www.python.org/downloads/release/python-391/) - Download it here!
+- Clone the repo with the [following command](https://github.com/UmaJenn/Hana/wiki/Selfhost#download)!
+- Install `Discord.py` in your terminal. 
 
 ### Download 
 Clone with git.  
 ```
 git clone https://github.com/UmaJenn/Hana.git
+```  
+Install `Discord.py`.
+``` 
+python3 -m pip install -U discord.py
+```
+
+### Installing Dependencies  
+- cd your folder (or right click the folder and click `New Terminal at Folder` if you're in Mac)
+- Run this in your terminal to get the dependencies the bot requires.  
+```
+python3 -m pip install -U pip
+```
+```
+python3 -m pip install -U -r requirements.txt
 ```
 
 ### Setting up!
