@@ -13,7 +13,7 @@
 ### Operating Systems
 As of writing this, Hana is proven to be able to work in the following operating systems:  
 - MacOS 10.15.6  
-- MacOS 11.1  
+- MacOS 11.0.1  
 - Arch linux x86_64  
 
 ### How can I self host Hana?
