@@ -62,6 +62,7 @@ DISCORD_TOKEN = insert-your-bot-token-here
 }
 ```
 - Paste your main account's user ID after `owners`, your portal ID after `server=`, a channel ID to log the bot joins in `logging`.
+ 	* Make sure that you put in your server id (an integer) so that the bot will listen to commands.
 - Choose your own prefix for your bot, put it after `prefix`, as well as the bot's game activity after `activity=`.
 - Close the `config.json` file run `main.py` file.
 - Your bot is up!
