@@ -66,7 +66,7 @@ DISCORD_TOKEN = insert-your-bot-token-here
  	* Make sure that you put in your server id (an integer) so that the bot will listen to commands.
 - Choose your own prefix for your bot, put it after `prefix`, as well as the bot's game activity after `activity=`.
 - Close the `config.json` file run `main.py` file.
-- Your bot is up!
+- Your bot is up! If you need the bot to be up 24/7, continue scrolling to the bottom.
 
 ### Inviting the bot
 * Invite the bot to your server by selecting your application, go to OAuth2 after clicking the hamburger menu. 
@@ -74,5 +74,33 @@ DISCORD_TOKEN = insert-your-bot-token-here
 * You should be able to see a link generated above the permissions. 
 * Copy that link and paste it to your browser's address bar then follow the prompted steps to invite your bot. 
 
-## Hosting Guide
-- If you're hosting on [Repl.it](https://repl.it), please visit this guide to make the bot running 24/7.
+
+```
+
+```
+
+# Hosting Guide
+
+## Hosting the bot on Repl.it
+### Why should I need this guide?
+* This guide is to continue to host the bot on for 24/7. 
+* Although you can find a guide in many other websites, this guide specifies towards this particular bot's functioning.
+
+### Does hosting the bot 24/7 through this method cost anything?
+* No. For other hosting services such as through a VPS, they require some sort of payment which some of us may not be able to handle paid services. 
+* For this method, we will be using [UptimeRobot](https://uptimerobot.com/).
+
+### Setting up
+* Register your account like any other website. It's free. 
+1. You will notice a small window saying `Your bot is alive!`. 
+     * Copy the `repl.co` link. It is known as the server link.
+1. Click on the `New Monitor` Button. 
+2. Choose `HTTP(S)` Monitor Type. 
+     * Give it a name that you would recognise (recommended: your bot's name)
+     * Paste your server link in the `URL/IP` field. 
+     * Set the monitoring interval to 29 Minutes (bot will go down in 30 minutes inactivity)
+     * Select yourself as one of the `Alert Contacts To Notify` so you're notified if the bot's offline.
+3. Click on `Create Monitor` and the bot will be up 24/7!
+
+## Note
+Repl might not be able to host it 24/7 so it **will** have a downtime of few minutes in every 24 hours but the bot will stay online for as long as it can.
