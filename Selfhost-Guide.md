@@ -30,6 +30,7 @@ As of writing this, Hana is proven to be able to work in the following operating
 - [Git](https://git-scm.com/downloads) in order to clone this repo.
 - [Discord.py library](https://github.com/Rapptz/discord.py). 
  	* Run `pip install discord.py` or `python3 -m pip install discord.py` in your terminal. 
+ 	* Run `pip install python-dotenv` as well. 
 - Clone the repo with the [following command](https://github.com/UmaJenn/Hana/wiki/Selfhost#download)!
 
 ### Download 
@@ -72,3 +73,6 @@ DISCORD_TOKEN = insert-your-bot-token-here
 * Choose `bot` in the scopes menu and select Administrator under Bot Permissions. 
 * You should be able to see a link generated above the permissions. 
 * Copy that link and paste it to your browser's address bar then follow the prompted steps to invite your bot. 
+
+## Hosting Guide
+- If you're hosting on [Repl.it](https://repl.it), please visit this guide to make the bot running 24/7.
