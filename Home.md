@@ -1,1 +1,0 @@
-Read through [this wiki](https://github.com/UmaJenn/Hana/wiki/Selfhost) to learn how to selfhost.
